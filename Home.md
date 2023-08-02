@@ -35,6 +35,25 @@ An admin is a user with administrative rights.
 ## Authentification
 Authentification is similar to [user authentification](https://github.com/victorBuzdugan/ConsumablesTracker/wiki/Home#authentification) with the following difference: an admin requests registration as a 'normal' user and is given administrative rights by another admin in the `Edit user` page
 
+## Main page
+On the main page you can look at your user dashboard, admin dashboard and statistics.
+
+### User dashboard
+Here you can see some stats about login name, products assigned and if you need to check the inventory.
+
+### Admin dashboard
+You can see a table of all the users, number of products assigned to them and their status:
+- requested registration: this new user requested registration; clicking the red link will [approve registration](https://github.com/victorBuzdugan/ConsumablesTracker/wiki/Home#registering) for this user
+- requested inventory: this user requested inventorying; clicking the yellow link will approve [inventory check](https://github.com/victorBuzdugan/ConsumablesTracker/wiki/Home#request-inventory-check) for this user
+- check inventory: this user needs to check inventory; by clicking the blue link you will reach the inventorying page for this user; you can [send the inventory for this user](https://github.com/victorBuzdugan/ConsumablesTracker/wiki/Home#inventorying-for-other-user)
+
+If there are products that need to be ordered you will see a red link that will get you to the `Order` page.
+
+In order to start inventory process for ALL users press the `Start Inventorying` button.
+
+### Statistics
+Here are a displayed some statistics.
+
 ## Inventorying
 
 ### Request inventory check
@@ -43,4 +62,14 @@ Admins cannot request inventory check. Click on your name in the main page switc
 You should see a red `Check inventory` link on the main page that means you need to check inventory. Click on this link or the `Inventory` link in main menu and proceed with inventorying.
 
 ### Inventorying
-Inventory check is identical to 'normal' [user inventorying](https://github.com/victorBuzdugan/ConsumablesTracker/wiki/Home#authentification).
+Inventory check is identical to 'normal' [user inventorying](https://github.com/victorBuzdugan/ConsumablesTracker/wiki#inventorying).
+
+### Inventorying for other user
+As an admin you can check inventory for all users (admins or not).
+
+On the main page in the [admin dashboard](https://github.com/victorBuzdugan/ConsumablesTracker/wiki#admin-dashboard) you can see which user has to check inventory. By clicking the blue link you will reach the inventorying page for this user. Proceed with [inventorying](https://github.com/victorBuzdugan/ConsumablesTracker/wiki#inventorying) as usual.
+
+### Inventory check start
+You can start inventorying for a single user by clicking his name on the main page admin dashboard, switching `Inventory check` to on and pressing `Update` button. On the main page admin dashboard you can see in this user status the blue link `check inventory`.
+
+In order to start inventorying for ALL users press the `Start Inventorying` button on the main page admin dashboard.
